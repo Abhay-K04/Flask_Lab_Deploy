@@ -5,13 +5,38 @@ body {
 }
 
 nav {
-    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #007BFF;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 5px;
+}
+
+nav .logo img {
+    vertical-align: middle;
+    height: 50px;
+}
+
+nav .nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav .nav-links a:hover {
+    text-decoration: underline;
 }
 
 table {
     width: 50%;
     border-collapse: collapse;
     margin-top: 20px;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
 }
 
 th, td {
