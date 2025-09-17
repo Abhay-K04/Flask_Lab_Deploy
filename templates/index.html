@@ -5,12 +5,21 @@
     <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    <nav>
-        <a href="/">Home</a> |
-        <a href="/form">Form</a> |
-        <a href="/data">Data</a>
-    </nav>
-    <h1>Welcome to Our Flask App</h1>
-    <img src="{{ url_for('static', filename='logo.jpg') }}" alt="Logo" width="300">
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <img src="{{ url_for('static', filename='logo.jpg') }}" alt="Logo" width="100">
+            </div>
+            <nav class="nav-links">
+                <a href="/">Home</a>
+                <a href="/form">Form</a>
+                <a href="/data">Data</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Welcome to Our Flask App</h1>
+    </main>
 </body>
 </html>
